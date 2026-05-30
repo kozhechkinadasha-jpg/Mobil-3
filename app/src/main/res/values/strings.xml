@@ -1,0 +1,78 @@
+<resources>
+    <string name="app_name">Kozhechkina Daria Andreevna</string>
+
+    <string name="drawer_open">Открыть боковое меню</string>
+    <string name="drawer_close">Закрыть боковое меню</string>
+
+    <string name="title_categories">Мои животные по категориям</string>
+    <string name="title_scroll">Советы по уходу (ScrollView)</string>
+    <string name="title_spinner">Выбрать тип животного</string>
+    <string name="title_bottom_activity">Открыть экран с BottomBar</string>
+
+    <string name="categories_hint">Выберите категорию из вашей коллекции:</string>
+    <string name="games_of_category">Животные категории: %1$s</string>
+    <string name="hint_add_game">Добавьте новое животное</string>
+    <string name="button_add">Добавить</string>
+    <string name="button_remove">Удалить</string>
+    <string name="edit_enabled_all_hint">В этой категории можно добавлять и удалять животных.</string>
+
+    <string name="spinner_title">Выберите тип животного:</string>
+    <string name="selected_game_type">Выбран тип: %1$s</string>
+
+    <string name="scroll_title">Короткие советы по уходу за животными</string>
+    <string name="scroll_line_1">1. Перед знакомством с животным узнайте его привычки и рацион.</string>
+    <string name="scroll_line_2">2. Обеспечьте просторное и чистое место для отдыха.</string>
+    <string name="scroll_line_3">3. Проверьте, что у животного всегда есть свежая вода.</string>
+    <string name="scroll_line_4">4. Кормите в одно и то же время каждый день.</string>
+    <string name="scroll_line_5">5. Следите за активностью, аппетитом и поведением питомца.</string>
+    <string name="scroll_line_6">6. При изменении поведения проконсультируйтесь с ветеринаром.</string>
+    <string name="scroll_line_7">7. Для стайных животных учитывайте социальные потребности.</string>
+    <string name="scroll_line_8">8. Для хищников обеспечьте безопасные условия содержания.</string>
+    <string name="scroll_line_9">9. Делайте короткие перерывы при длительных прогулках с питомцем.</string>
+    <string name="scroll_line_10">10. После прогулки проверьте лапы и шерсть на загрязнения.</string>
+    <string name="scroll_line_11">11. Регулярно меняйте подстилку и убирайте жилище.</string>
+    <string name="scroll_line_12">12. Храните корм в сухом прохладном месте.</string>
+    <string name="scroll_line_13">13. Если есть сомнения в уходе, сверяйтесь с проверенными источниками.</string>
+    <string name="scroll_line_14">14. Для тренировок используйте таймер на телефоне.</string>
+    <string name="scroll_line_15">15. При содержании нескольких животных разделяйте их зоны.</string>
+    <string name="scroll_line_16">16. Ведите дневник кормления и прививок в одном месте.</string>
+    <string name="scroll_line_17">17. Новичкам в уходе давайте время привыкнуть к режиму.</string>
+    <string name="scroll_line_18">18. Если уход затянулся, разбейте процедуры на этапы.</string>
+    <string name="scroll_line_19">19. Перед визитом к ветеринару подготовьте список вопросов.</string>
+    <string name="scroll_line_20">20. Храните аксессуары для ухода в отдельных контейнерах.</string>
+    <string name="scroll_line_21">21. После каждой прогулки протирайте лапы чистой салфеткой.</string>
+    <string name="scroll_line_22">22. Отмечайте, какие добавки или витамины давали питомцу.</string>
+    <string name="scroll_line_23">23. Если животных несколько, заранее распределите зоны кормления.</string>
+    <string name="scroll_line_24">24. Для новых владельцев держите под рукой памятку по уходу.</string>
+    <string name="scroll_line_25">25. Уточните график вакцинации до появления питомца дома.</string>
+    <string name="scroll_line_26">26. При спорных симптомах сверяйтесь с рекомендациями ветеринара.</string>
+    <string name="scroll_line_27">27. Не забывайте о сезонной обработке от паразитов.</string>
+    <string name="scroll_line_28">28. Подготовьте отдельное место для игрушек и расчёски.</string>
+    <string name="scroll_line_29">29. По итогам недели фиксируйте изменения в поведении питомца.</string>
+    <string name="scroll_line_30">30. Держите миски и лежанку вдали от сквозняков и влаги.</string>
+    <string name="hint_scroll_note">Ваши заметки по уходу за животными...</string>
+
+    <string name="bottom_collection">Галерея</string>
+    <string name="bottom_top">Топ</string>
+    <string name="bottom_about">О проекте</string>
+
+    <string name="item_image_desc">Фото животного</string>
+    <string name="top_games_title">Топ животных для начала изучения</string>
+    <string name="top_games_content">1) Лев\n2) Слон\n3) Дельфин\n4) Орёл\n5) Красная панда</string>
+    <string name="about_title">О проекте</string>
+    <string name="about_content">Учебное приложение по теме животных. Здесь собраны примеры ListView, ScrollView, Spinner, RecyclerView и навигации через Drawer + BottomBar.</string>
+
+    <string-array name="board_game_categories">
+        <item>Млекопитающие</item>
+        <item>Птицы</item>
+        <item>Рептилии</item>
+        <item>Морские животные</item>
+    </string-array>
+
+    <string-array name="game_types">
+        <item>Домашние</item>
+        <item>Дикие</item>
+        <item>Водные</item>
+        <item>Экзотические</item>
+    </string-array>
+</resources>
